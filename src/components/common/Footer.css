@@ -1,0 +1,13 @@
+.app-footer {
+  background: linear-gradient(155deg, #668f45, #28b9d2, #668f45);
+  padding: 2rem 0;
+  margin-top: 4rem;
+  color: white;
+  text-align: center;
+}
+
+.footer-text {
+  margin: 0;
+  font-size: 0.95rem;
+  opacity: 0.95;
+}

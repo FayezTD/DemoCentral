@@ -1,0 +1,90 @@
+/* src/components/layout/DemoPageLayout.css */
+
+.demo-detail-page {
+  background: #f7fafc;
+  min-height: 100vh;
+  padding-bottom: 60px;
+}
+
+/* Header & Buttons */
+.demo-detail-header {
+  background: linear-gradient(135deg, #e8f5e9 0%, #b3e5fc 100%);
+  text-align: center;
+  padding: 2.5rem 1rem 2rem 1rem;
+  border-radius: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+.demo-header-icon {
+  font-size: 4rem;
+  margin: 0.75rem 0 0.25rem 0;
+}
+.demo-detail-title {
+  font-size: 2.25rem;
+  margin-bottom: 0.5rem;
+  font-weight: 800;
+}
+.category-badge {
+  margin-bottom: .5rem;
+}
+.demo-detail-subtitle {
+  font-size: 1.09rem;
+  color: #466c6d;
+  margin: 0.5rem 0 1.5rem 0;
+}
+.hero-launch-button {
+  margin: 1.5rem 0 0 0;
+  font-size: 1.1rem;
+  padding: 0.9rem 2.5rem;
+  border-radius: 1.5rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #4fc3f7 0%, #43a047 100%);
+}
+
+/* Details/Sidebar Cards */
+.detail-card,
+.sticky-card {
+  border: none;
+  border-radius: 1.2rem;
+  box-shadow: 0 8px 24px rgba(72, 118, 136, 0.07);
+  margin-bottom: 2rem;
+  background: #fff;
+}
+
+.section-title {
+  border-bottom: 2px solid #e8f5e9;
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.25rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+/* List styling */
+.problem-item,
+.solution-item,
+.sidebar-list-item {
+  border: none !important;
+  padding: 0.65rem 0;
+  font-size: 0.98rem;
+}
+.problem-item { color: #bf2600; }
+.solution-item { color: #2e7d32; }
+.sidebar-list-item { color: #37474f; }
+
+.sticky-card {
+  position: sticky;
+  top: 2.5rem;
+}
+
+.sidebar-title {
+  font-weight: bold;
+  font-size: 1.14rem;
+  margin-bottom: 1.05rem;
+}
+.sidebar-subtitle {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 1rem 0 0.35rem 0;
+}
+.text-muted {
+  color: #7b8a8b!important;
+}

@@ -1,0 +1,91 @@
+.demo-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  min-height: 420px;
+  margin-bottom: 1.5rem;
+}
+
+.demo-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 25px 50px rgba(124, 179, 66, 0.25);
+  border-color: #7cb342;
+}
+
+.demo-icon-large {
+  font-size: 2.5rem;
+}
+
+.demo-card-title {
+  color: #1e293b;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  line-height: 1.3;
+}
+
+.demo-card-description {
+  color: #64748b;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  min-height: 120px;
+}
+
+.demo-card-button {
+  background: linear-gradient(135deg, #7cb342 0%, #8bc34a 100%);
+  border: none;
+  border-radius: 10px;
+  padding: 0.8rem 2rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 6px 15px rgba(124, 179, 66, 0.3);
+  transition: all 0.3s ease;
+}
+
+/* Add this to src/components/demos/DemoCard.css */
+
+.demo-card-link {
+  text-decoration: none; /* Removes the underline from the link */
+  color: inherit;
+  display: block; /* Makes the link take up the full card space */
+}
+
+.demo-card-link:hover {
+  color: inherit; /* Prevents text color from changing on hover */
+}
+
+/* src/components/demos/DemoCard.css */
+.demo-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  height: 100%;
+}
+
+.demo-card-link:visited,
+.demo-card-link:hover {
+  color: inherit;
+}
+
+.demo-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: 340px;
+}
+
+.demo-card .card-body {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+
+.demo-card-button:hover {
+  background: linear-gradient(135deg, #8bc34a 0%, #4caf50 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(124, 179, 66, 0.4);
+}
